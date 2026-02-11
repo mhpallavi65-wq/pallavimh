@@ -1,0 +1,11 @@
+@startuml
+entity "Order" as Order {
+  *orderId : Integer <<PK>>
+  --
+  customerName : String
+  productName : String
+  quantity : Integer
+  price : Double
+  orderStatus : String
+}
+@enduml
